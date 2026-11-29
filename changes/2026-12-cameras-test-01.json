@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-cameras-test-01",
+  "summary_ru": "Первый тест: камеры, сайт + Netlify Forms, $10/день, радиус 15 миль от Woodland Hills, 2 объявления (цена / посылки у двери). Объявление C в резерве.",
+  "ops": [
+    {
+      "op": "create_campaign",
+      "ref": "camp",
+      "name": "SIB | Cameras | Leads | Test 01",
+      "objective": "OUTCOME_LEADS",
+      "status": "ACTIVE"
+    },
+    {
+      "op": "create_adset",
+      "ref": "set",
+      "campaign": "camp",
+      "name": "SIB | Cameras | SFV 15mi | Website Lead",
+      "daily_budget_usd": 10,
+      "event": "LEAD",
+      "status": "ACTIVE"
+    },
+    {
+      "op": "upload_image",
+      "ref": "img_a",
+      "path": "creatives/2026-12-cameras-01/a-price/slide-01.png"
+    },
+    {
+      "op": "upload_image",
+      "ref": "img_b",
+      "path": "creatives/2026-12-cameras-01/b-porch/slide-01.png"
+    },
+    {
+      "op": "create_ad",
+      "adset": "set",
+      "campaign_name": "SIB | Cameras | Leads | Test 01",
+      "name": "SIB | Cameras | A price",
+      "image": "img_a",
+      "status": "ACTIVE",
+      "primary_text": "Thinking about cameras for your home?\nA 4-camera starter system in LA usually runs $1,500–$2,500 installed.\n\nWe walk the property with you and quote a fixed price. Free on-site estimate in the San Fernando Valley and West LA.",
+      "headline": "Security Cameras, Installed",
+      "description": "Free on-site estimate",
+      "cta": "GET_QUOTE"
+    },
+    {
+      "op": "create_ad",
+      "adset": "set",
+      "campaign_name": "SIB | Cameras | Leads | Test 01",
+      "name": "SIB | Cameras | B porch",
+      "image": "img_b",
+      "status": "ACTIVE",
+      "primary_text": "Lots of packages on the porch this month?\nA wired 4K camera system records to a recorder inside your home, and the phone app is free.\n\nLocal installer in the San Fernando Valley. Free on-site estimate.",
+      "headline": "See Who's at Your Door, in 4K",
+      "description": "Fully insured",
+      "cta": "GET_QUOTE"
+    }
+  ]
+}
