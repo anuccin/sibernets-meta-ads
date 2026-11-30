@@ -1,0 +1,64 @@
+{
+  "_comment": "Art edits this file. The agent reads it every run and never changes it. Money in USD.",
+  "graph_api_version": "v26.0",
+  "timezone": "America/Los_Angeles",
+
+  "account": {
+    "ad_account_env": "META_AD_ACCOUNT_ID",
+    "page_env": "META_PAGE_ID",
+    "pixel_id": "1269752161690681",
+    "instagram_actor_env": "META_IG_ACTOR_ID"
+  },
+
+  "guardrails": {
+    "monthly_spend_cap_usd": 300,
+    "max_total_daily_budget_usd": 10,
+    "max_budget_step_pct": 20,
+    "min_days_between_edits_per_adset": 7,
+    "max_active_ads": 3,
+    "name_prefix": "SIB |",
+    "allowed_actions": ["create_campaign", "create_adset", "upload_image", "create_ad", "set_status", "set_daily_budget"],
+    "never": "delete objects, edit a running ad's creative, publish without a merged change file, touch objects without the name prefix"
+  },
+
+  "targeting_defaults": {
+    "special_ad_categories": [],
+    "_special_ad_categories_note": "TODO(Art): Meta's Housing category covers 'housing repair services'. Cameras/Wi-Fi are not repair, so we start with none. If Meta rejects ads or asks for a category, switch to [\"HOUSING\"] (then: radius >= 15 mi, no age/gender limits).",
+    "center": {"name": "Sibernets, Woodland Hills (GBP pin)", "latitude": 34.1708566, "longitude": -118.5721366},
+    "radius_miles": 15,
+    "location_types": ["home", "recent"],
+    "age_min": 25,
+    "advantage_audience": true
+  },
+
+  "creative": {
+    "opt_out_features": ["image_touchups", "text_optimizations", "inline_comment", "image_templates", "image_animation"],
+    "_opt_out_note": "Meta AI enhancements stay OFF (no music, overlays, generated images, rewritten text). Names from Marketing API AdCreativeFeaturesSpec; if Meta rejects a name, the run reports it and stops.",
+    "default_cta": "GET_QUOTE",
+    "primary_text_max": 300,
+    "primary_text_hook_chars": 125,
+    "headline_max": 40,
+    "description_max": 30,
+    "image_size": "1080x1350 (4:5)"
+  },
+
+  "landing": {
+    "url": "https://sibernets.com/",
+    "anchor": "#contact",
+    "utm": "utm_source=meta&utm_medium=paid_social&utm_campaign={campaign}&utm_content={ad}"
+  },
+
+  "kpi": {
+    "tcpl_usd": 60,
+    "_tcpl_note": "TODO(Art): target cost per QUALIFIED lead. 60 is a starting assumption, not data. Replace after 30 days with real numbers (trailing CPL x 0.8).",
+    "learning_days": 7,
+    "frequency_warning": 2.5,
+    "frequency_critical": 4.0,
+    "ctr_red_flag_pct": 0.8
+  },
+
+  "schedule": {
+    "weekly_run": "Wed 10:20 America/Los_Angeles",
+    "monthly_tasks_days": "1-7"
+  }
+}
