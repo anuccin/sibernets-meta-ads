@@ -1,0 +1,39 @@
+{
+  "taken_at": "2026-12-09T18:21:06.202170+00:00",
+  "api": "v26.0",
+  "campaigns": [
+    {
+      "id": "120259758654780001",
+      "name": "SIB | Cameras | Leads | Test 01",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_LEADS",
+      "special_ad_categories": [],
+      "created_time": "2026-12-02T10:21:08-0800",
+      "updated_time": "2026-12-02T10:21:08-0800"
+    }
+  ],
+  "adsets": [
+    {
+      "id": "120259758654990001",
+      "name": "SIB | Cameras | SFV 15mi | Website Lead",
+      "campaign_id": "120259758654780001",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "daily_budget": "1000",
+      "lifetime_budget": "0",
+      "optimization_goal": "OFFSITE_CONVERSIONS",
+      "created_time": "2026-12-02T10:21:10-0800",
+      "updated_time": "2026-12-02T10:21:28-0800",
+      "start_time": "2026-12-02T10:21:10-0800"
+    }
+  ],
+  "ads": [],
+  "insights": {
+    "last_7d": [],
+    "last_14d": [],
+    "this_month": [],
+    "last_month": []
+  },
+  "account_month_to_date_spend": 0.0
+}
