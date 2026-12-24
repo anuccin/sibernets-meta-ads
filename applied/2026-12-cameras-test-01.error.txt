@@ -1,3 +1,4 @@
 META API ERROR 100/1885183: Ads creative post was created by an app that is in development mode. It must be in public to create this ad. (path: act_25705718495753976/adcreatives)
 (2026-12-09 повтор: та же ошибка)
 (2026-12-16 повтор, 3-я неделя: та же ошибка)
+(2026-12-23 повтор, 4-я неделя: та же ошибка)
