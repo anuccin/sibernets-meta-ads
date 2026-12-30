@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-30-swap-b-to-c",
+  "summary_ru": "Праздничное объявление B («HOLIDAY DELIVERIES», «this month») после Нового года устарело: создать резервное C (аккуратный монтаж) и поставить B на паузу. Бюджет не меняется. Применять ТОЛЬКО ПОСЛЕ 2026-12-cameras-test-01 (по алфавиту этот файл идёт раньше).",
+  "ops": [
+    {
+      "op": "upload_image",
+      "ref": "img_c",
+      "path": "creatives/2026-12-cameras-01/c-clean-install/slide-01.png"
+    },
+    {
+      "op": "create_ad",
+      "adset": "SIB | Cameras | SFV 15mi | Website Lead",
+      "campaign_name": "SIB | Cameras | Leads | Test 01",
+      "name": "SIB | Cameras | C clean install",
+      "image": "img_c",
+      "status": "ACTIVE",
+      "primary_text": "Planning security cameras for your home?\nWe walk the property, mark the camera positions and run one labeled Cat6 cable to each camera.\n\nFully insured. Lifetime warranty on our workmanship. Free on-site estimate in the San Fernando Valley.",
+      "headline": "Clean Camera Installation",
+      "description": "Free on-site estimate",
+      "cta": "GET_QUOTE"
+    },
+    {
+      "op": "set_status",
+      "target": {"name": "SIB | Cameras | B porch", "kind": "ads"},
+      "status": "PAUSED"
+    }
+  ]
+}
